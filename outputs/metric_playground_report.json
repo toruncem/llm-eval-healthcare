@@ -1,0 +1,50 @@
+{
+  "aggregate": {
+    "rouge": {
+      "rouge1": 0.7054425837320574,
+      "rouge2": 0.5254901960784314,
+      "rougeL": 0.5918062200956937
+    },
+    "semantic": {
+      "synonymsim": 0.725
+    }
+  },
+  "per_example": [
+    {
+      "id": "m1_synonym_paraphrase",
+      "reference": "Patient denies chest pain and reports shortness of breath on exertion.",
+      "candidate": "Patient denies angina and reports dyspnea with exertion.",
+      "rouge1_f": 0.5263157894736842,
+      "rouge2_f": 0.23529411764705882,
+      "rougeL_f": 0.5263157894736842,
+      "synonymsim": 0.9
+    },
+    {
+      "id": "m2_extra_fluff",
+      "reference": "Started metformin 500 mg twice daily today.",
+      "candidate": "Started metformin 500 mg twice daily today. Also start ibuprofen 600 mg every 8 hours.",
+      "rouge1_f": 0.6363636363636364,
+      "rouge2_f": 0.6,
+      "rougeL_f": 0.6363636363636364,
+      "synonymsim": 0.5
+    },
+    {
+      "id": "m3_negation_flip",
+      "reference": "Denies fever and chills.",
+      "candidate": "Has fever and chills.",
+      "rouge1_f": 0.75,
+      "rouge2_f": 0.6666666666666666,
+      "rougeL_f": 0.75,
+      "synonymsim": 0.6
+    },
+    {
+      "id": "m4_order_rephrase",
+      "reference": "Begin low-dose inhaled corticosteroid daily; continue albuterol as needed.",
+      "candidate": "Continue albuterol as needed and begin a daily low-dose inhaled corticosteroid.",
+      "rouge1_f": 0.9090909090909091,
+      "rouge2_f": 0.6,
+      "rougeL_f": 0.45454545454545453,
+      "synonymsim": 0.9
+    }
+  ]
+}
