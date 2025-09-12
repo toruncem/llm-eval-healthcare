@@ -14,7 +14,7 @@ A minimal, **re-eval only** toolkit to teach and demo differences between:
 make setup          # 3.11 venv + rouge only
 source .venv/bin/activate
 make eval-text      # ROUGE + SynonymSim (no Torch)
-```bash
+```
 
 **Run text metrics (ROUGE & BERTScore)**
 ```bash
