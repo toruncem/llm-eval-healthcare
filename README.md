@@ -1,11 +1,9 @@
 # LLM Evals — Metrics-Only Starter
 
-A minimal, **re-eval only** toolkit to teach and demo differences between:
+A **re-eval only** toolkit to teach and demo differences between:
 - **ROUGE-1/2/L** (n-gram overlap)
 - **BERTScore** (semantic similarity)
 - **F1** for structured extraction (precision/recall/F1 on sets)
-
-No RAG, no PHI checks, no CI — just edit candidates/predictions and re-run metrics to *see* what changes.
 
 ---
 
