@@ -1,9 +1,11 @@
 # LLM Evals — Metrics-Only Starter
 
-A **re-eval only** toolkit to teach and demo differences between:
+A minimal, **re-eval only** toolkit to teach and demo differences between:
 - **ROUGE-1/2/L** (n-gram overlap)
 - **BERTScore** (semantic similarity)
 - **F1** for structured extraction (precision/recall/F1 on sets)
+
+No RAG, no PHI checks, no CI — just edit candidates/predictions and re-run metrics to *see* what changes.
 
 ---
 
@@ -71,4 +73,33 @@ make eval-text SEMANTIC=bert
 If you want to stick to the no-download path, run:
 ```bash
 make eval-text           # uses SynonymSim (no torch)
+```
+
+
+---
+
+## Auto-use Python 3.11 (avoids NumPy/Torch version issues)
+
+**macOS/Linux**
+```bash
+# creates a venv with python3.11 and installs deps
+make setup          # ROUGE + SynonymSim (no torch)
+make setup-bert     # also installs torch + transformers + bert-score
+source .venv/bin/activate
+make eval-text              # default: SEMANTIC=synonym
+make eval-text SEMANTIC=bert  # requires setup-bert
+```
+
+> If you don't have Python 3.11:
+> - macOS: `brew install python@3.11`
+> - Ubuntu: `sudo apt-get install -y python3.11 python3.11-venv`
+
+**Windows (PowerShell)**
+```powershell
+# uses 'py -3.11' to create the venv and install deps
+powershell -ExecutionPolicy Bypass -File scripts\setup.ps1          # lite (no torch)
+powershell -ExecutionPolicy Bypass -File scripts\setup.ps1 -Mode bert  # with torch
+.\.venv\Scripts\Activate.ps1
+make eval-text
+# or: make eval-text SEMANTIC=bert
 ```

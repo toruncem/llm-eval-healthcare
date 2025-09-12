@@ -10,3 +10,12 @@ eval-text:
 # Compute F1 over structured extraction gold vs. predictions
 eval-fields:
 	$(PY) src/evals/f1_eval.py --gold data/eval/field_extraction_gold.jsonl --pred data/eval/field_extraction_pred.jsonl --report outputs/field_f1_report.json
+
+
+# Create a Python 3.11 venv and install deps (macOS/Linux)
+setup:
+	bash scripts/setup.sh
+
+# Same but also installs torch/transformers/bert-score
+setup-bert:
+	bash scripts/setup.sh bert
