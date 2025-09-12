@@ -1,0 +1,4 @@
+{"id": "m1_synonym_paraphrase", "reference": "Patient denies chest pain and reports shortness of breath on exertion.", "candidate": "Patient denies angina and reports dyspnea with exertion."}
+{"id": "m2_extra_fluff", "reference": "Started metformin 500 mg twice daily today.", "candidate": "Started metformin 500 mg twice daily today. Also start ibuprofen 600 mg every 8 hours."}
+{"id": "m3_negation_flip", "reference": "Denies fever and chills.", "candidate": "Has fever and chills."}
+{"id": "m4_order_rephrase", "reference": "Begin low-dose inhaled corticosteroid daily; continue albuterol as needed.", "candidate": "Continue albuterol as needed and begin a daily low-dose inhaled corticosteroid."}

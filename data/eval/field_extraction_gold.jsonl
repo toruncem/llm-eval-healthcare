@@ -1,0 +1,3 @@
+{"id": "fx1", "gold": {"problems": ["hypertension"], "medications": ["lisinopril 20 mg daily"], "allergies": ["penicillin"], "plan": "increase lisinopril to 30 mg; DASH diet; follow-up in 4 weeks"}}
+{"id": "fx2", "gold": {"problems": ["type 2 diabetes mellitus"], "medications": ["metformin 500 mg bid"], "allergies": [], "plan": "start metformin; lifestyle counseling; a1c goal <7%"}}
+{"id": "fx3", "gold": {"problems": ["asthma"], "medications": ["albuterol", "low-dose inhaled corticosteroid"], "allergies": [], "plan": "begin low-dose ics daily; continue albuterol as needed"}}

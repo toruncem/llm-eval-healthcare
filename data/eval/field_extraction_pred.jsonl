@@ -1,0 +1,3 @@
+{"id": "fx1", "prediction": {"problems": ["hypertension"], "medications": ["lisinopril 20 mg"], "allergies": ["penicillin"], "plan": "increase lisinopril to 30 mg; DASH diet"}}
+{"id": "fx2", "prediction": {"problems": ["diabetes mellitus"], "medications": ["metformin"], "allergies": [], "plan": "start metformin; lifestyle advice; a1c goal under 7"}}
+{"id": "fx3", "prediction": {"problems": ["asthma"], "medications": ["albuterol"], "allergies": [], "plan": "continue albuterol as needed"}}
