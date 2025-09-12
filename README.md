@@ -5,15 +5,16 @@ A minimal, **re-eval only** toolkit to teach and demo differences between:
 - **BERTScore** (semantic similarity)
 - **F1** for structured extraction (precision/recall/F1 on sets)
 
-No RAG, no PHI checks, no CI — just edit candidates/predictions and re-run metrics to *see* what changes.
-
 ---
 
 ## Quickstart
 
 **Requirements**
-- Python 3.10+
-- `pip install -r requirements.txt`
+```bash
+make setup          # 3.11 venv + rouge only
+source .venv/bin/activate
+make eval-text      # ROUGE + SynonymSim (no Torch)
+```bash
 
 **Run text metrics (ROUGE & BERTScore)**
 ```bash
